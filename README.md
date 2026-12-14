@@ -32,6 +32,6 @@ const fozg = {
 
 ![Profile views](https://komarev.com/ghpvc/?username=fozg&color=ff69b4&style=flat-square&label=Brave+visitors)
 
-*Thanks for stopping by! Now go drink some water 💧*
+*Thanks for stopping by! Now go review what your AI just pushed 🤖👀*
 
 </div>
