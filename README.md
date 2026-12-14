@@ -1,25 +1,37 @@
-# Hi, I'm fozg 👋
+<div align="center">
 
-I'm a developer who enjoys building things and exploring new technologies.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+fozg+%F0%9F%91%8B;I+turn+coffee+into+bugs+%E2%98%95%E2%86%92%F0%9F%90%9B;...and+bugs+into+features+%E2%9C%A8;My+bots+write+code+while+I+nap+%F0%9F%A4%96%F0%9F%92%A4" alt="Typing intro" />
 
-## About Me
+</div>
 
-- 🔭 Currently working on side projects and open source contributions
-- 🌱 Always learning and experimenting with new tools and frameworks
-- 💬 Feel free to reach out if you want to collaborate or just chat
+```ts
+const fozg = {
+  status: "probably debugging something that worked yesterday",
+  fuel: ["☕ coffee", "🍜 phở", "🎧 lo-fi"],
+  superpower: "fixing it by staring at it until it gets scared",
+  weakness: "naming variables",
+  bots: "a whole team, and they work harder than I do 🤖",
+  motto: "It works on my machine. Ship the machine.",
+};
+```
 
-## Tech Stack
+## 🎲 Fun facts
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+- 🐛 Every bug I fix spawns two new ones. It's a family business.
+- 🤖 I built bots to do my work. Now I'm their project manager.
+- 🌙 My best code is written at 2 AM. My worst code is also written at 2 AM.
+- 🔥 `git push --force` is my cardio.
 
-## GitHub Stats
+## 📟 Current status
 
-![fozg's GitHub stats](https://github-readme-stats.vercel.app/api?username=fozg&show_icons=true&theme=dracula)
+```
+[████████████░░░░░░░░] 60% loading motivation...
+```
 
----
+<div align="center">
 
-*Feel free to explore my repositories!*
+![Profile views](https://komarev.com/ghpvc/?username=fozg&color=ff69b4&style=flat-square&label=Brave+visitors)
+
+*Thanks for stopping by! Now go drink some water 💧*
+
+</div>
