@@ -9,7 +9,7 @@ const fozg = {
   status: "probably debugging something that worked yesterday",
   fuel: ["☕ coffee", "🍜 phở", "🎧 lo-fi"],
   superpower: "fixing it by staring at it until it gets scared",
-  weakness: "naming variables",
+  weakness: "reviewing 2,000 lines my AI wrote in 3 seconds",
   bots: "a whole team, and they work harder than I do 🤖",
   motto: "It works on my machine. Ship the machine.",
 };
